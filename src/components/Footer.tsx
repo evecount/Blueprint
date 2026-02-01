@@ -14,7 +14,7 @@ export function Footer() {
   return (
     <footer className="border-t bg-card/50">
         <div className="mx-auto max-w-screen-xl px-4 py-12 sm:px-6 lg:px-8">
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
                 <div className="text-center sm:text-left sm:col-span-2">
                    <div className="flex items-center justify-center gap-2 sm:justify-start">
                         <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/80">
@@ -65,10 +65,7 @@ export function Footer() {
                             Partnerships
                         </Link>
                     </nav>
-                </div>
-
-                 <div className="text-center sm:text-left">
-                    <p className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+                    <p className="mt-6 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                         Legal
                     </p>
                     <nav className="mt-4 flex flex-col gap-2 text-sm">
