@@ -26,12 +26,6 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
       "imageHint": "child abacus"
     },
     {
-      "id": "p2-math",
-      "description": "Colorful counting blocks for kids.",
-      "imageUrl": "/images/primary2-math.png",
-      "imageHint": "counting blocks"
-    },
-    {
       "id": "p3-science",
       "description": "Illustration of a butterfly life cycle.",
       "imageUrl": "/images/primary3-science.png",
@@ -42,12 +36,6 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
       "description": "A colorful map of Singapore.",
       "imageUrl": "/images/primary4-social-studies.png",
       "imageHint": "singapore map"
-    },
-    {
-      "id": "p5-math",
-      "description": "A chart showing fractions.",
-      "imageUrl": "/images/primary5-maths.png",
-      "imageHint": "fractions chart"
     },
     {
       "id": "p6-science",
