@@ -7,7 +7,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Shield, DollarSign, BrainCircuit, Handshake, Info, GraduationCap } from 'lucide-react';
+import { Shield, DollarSign, BrainCircuit, Handshake, Info, GraduationCap, Camera } from 'lucide-react';
 import Link from 'next/link';
 
 export default function FaqPage() {
@@ -75,6 +75,30 @@ export default function FaqPage() {
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
                 Our long-term vision is to create a fully adaptive learning ecosystem. Using AI, the platform will learn each student's strengths and weaknesses to generate personalized quizzes that target their specific needs. This creates a dynamic feedback loop that makes learning more effective and engaging. You can read about this on our <Link href="/automation" className="underline">Automation page</Link>.
+              </AccordionContent>
+            </AccordionItem>
+             <AccordionItem value="item-6">
+              <AccordionTrigger>
+                <div className="flex items-center gap-3">
+                  <Camera className="w-5 h-5 text-primary" />
+                  <span className="font-semibold text-left">How does Blueprint handle pictorial questions?</span>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent className="space-y-2 text-muted-foreground">
+                <p>
+                    You've identified one of the biggest challenges in digital learning for the Singaporean syllabus! Pictorial questions, especially in primary school math, are crucial but difficult for AI to generate from scratch.
+                </p>
+                <p>
+                    Our solution is a partnership between our AI and the community. The <strong>"Ask a Question"</strong> feature is designed specifically for this. When you or a student scans a pictorial question from a worksheet:
+                </p>
+                <ol className="space-y-1 list-decimal list-inside pl-4">
+                  <li>Our AI analyzes the image, understands the context of the pictures (e.g., "3 groups of 4 stars"), and reads the text.</li>
+                  <li>It then converts this complex, visual problem into a standardized, text-based multiple-choice question.</li>
+                  <li>This new question can then be added to the library for all students to practice with.</li>
+                </ol>
+                <p className="pt-2">
+                    This way, the community can help build a comprehensive and accurate question bank that truly reflects the visual nature of the primary school curriculum, turning every worksheet into a digital learning opportunity.
+                </p>
               </AccordionContent>
             </AccordionItem>
           </Accordion>
