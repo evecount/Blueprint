@@ -3,7 +3,7 @@ import type { Resource } from '@/lib/types';
 
 export const p1Math: Resource = {
   id: 'p1-math',
-  name: 'Primary 1 Maths',
+  name: 'P1 Math Challenge',
   createdAt: new Date().toISOString(),
   questions: [
     {

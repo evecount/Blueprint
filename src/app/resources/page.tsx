@@ -43,9 +43,10 @@ export default function ResourcesPage() {
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {resources.map((resource) => {
             const resourceImage = PlaceHolderImages.find((img) => img.id === resource.id);
+            const linkHref = resource.id === 'p1-math' ? '/math-challenge' : `/quiz/${resource.id}`;
             return (
                <Card key={resource.id} className="relative overflow-hidden rounded-lg shadow-lg group aspect-square">
-                  <Link href={`/quiz/${resource.id}`} passHref className="absolute inset-0 z-10">
+                  <Link href={linkHref} passHref className="absolute inset-0 z-10">
                     <span className="sr-only">Start quiz for {resource.name}</span>
                   </Link>
                   
@@ -75,7 +76,7 @@ export default function ResourcesPage() {
                           </Button>
                         </DropdownMenuTrigger>
                         <DropdownMenuContent align="end">
-                           <DropdownMenuItem onSelect={() => router.push(`/quiz/${resource.id}`)}>
+                           <DropdownMenuItem onSelect={() => router.push(linkHref)}>
                                 <PlayCircle className="w-4 h-4 mr-2" />
                                 Start Quiz
                             </DropdownMenuItem>
