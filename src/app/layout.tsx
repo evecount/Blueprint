@@ -8,12 +8,12 @@ import { FirebaseClientProvider } from '@/firebase/client-provider';
 const siteUrl = 'https://blueprintalk.com';
 
 export const metadata: Metadata = {
-  title: 'Exam Tutor: AI Study Tools & Storybook Creator',
-  description: 'Exam Tutor is a free learning platform with AI-powered quiz generation, homework help, and a magical storybook creator that turns your child\'s words into an illustrated colouring book.',
-  keywords: ['AI study tools', 'quiz generator', 'homework help', 'storybook creator', 'coloring book maker', 'free educational resources', 'collaborative learning', 'AI for students', 'parenting tools'],
+  title: 'Free Exam Tutor: AI Study Tools & Homework Help',
+  description: 'Exam Tutor is a free learning platform with AI-powered quiz generation, homework help for the Singapore syllabus, and a magical storybook creator that turns your child\'s words into an illustrated colouring book.',
+  keywords: ['free exam tutor', 'AI study tools', 'quiz generator', 'homework help', 'storybook creator', 'coloring book maker', 'free educational resources', 'singapore syllabus', 'primary school math', 'AI for students', 'parenting tools'],
   openGraph: {
-    title: 'Exam Tutor: AI Study Tools & Storybook Creator',
-    description: 'A free, AI-powered learning platform with quiz generation and a magical storybook creator.',
+    title: 'Free Exam Tutor: AI Study Tools & Homework Help',
+    description: 'A free, AI-powered learning platform with quiz generation, homework help, and a magical storybook creator.',
     url: siteUrl,
     siteName: 'Exam Tutor',
     images: [
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Exam Tutor: AI Study Tools & Storybook Creator',
-    description: 'A free, AI-powered learning platform with quiz generation and a magical storybook creator.',
+    title: 'Free Exam Tutor: AI Study Tools & Homework Help',
+    description: 'A free, AI-powered learning platform with quiz generation, homework help, and a magical storybook creator.',
     images: [`${siteUrl}/images/hero-section.png`],
   },
 };
