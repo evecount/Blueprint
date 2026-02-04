@@ -39,7 +39,7 @@ export function Footer() {
                             Ask a Question
                         </Link>
                         <Link href="/storybook" className="text-muted-foreground transition-colors hover:text-foreground">
-                            Storybook Creator
+                            Write a Book
                         </Link>
                         <Link href="/automation" className="text-muted-foreground transition-colors hover:text-foreground">
                             Automation

@@ -40,7 +40,7 @@ const studentMenuItems = [
   { href: '/chat', label: 'Chat with Notes', icon: MessageSquare },
   { href: '/contribute', label: 'Ask a Question', icon: Gift },
   { href: '/math-challenge', label: 'Math Challenge', icon: ToyBrick },
-  { href: '/storybook', label: 'Storybook Creator', icon: BookImage },
+  { href: '/storybook', label: 'Write a Book', icon: BookImage },
 ];
 
 const infoMenuItems = [
@@ -138,8 +138,8 @@ export function AppLayout({ children }: { children: ReactNode }) {
           </Link>
           <Link href="/storybook" passHref>
             <Button>
-              <BookImage className="mr-2" />
-              Create A Storybook
+              <BookImage className="w-4 h-4 mr-2" />
+              Write A Book
             </Button>
           </Link>
           <UserMenu />
