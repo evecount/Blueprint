@@ -15,12 +15,12 @@ export default function TermsPage() {
         </CardHeader>
         <CardContent className="space-y-4 text-muted-foreground">
           <p>
-            Welcome to Blueprint! These terms and conditions outline the rules and regulations for the use of
-            Blueprint's Website, which is a property of Eve Count Pte Ltd Singapore.
+            Welcome to Exam Tutor! These terms and conditions outline the rules and regulations for the use of
+            Exam Tutor's Website, which is a property of Eve Count Pte Ltd Singapore.
           </p>
           <p>
             By accessing this website we assume you accept these terms and conditions. Do not continue to use
-            Blueprint if you do not agree to take all of the terms and conditions stated on this page.
+            Exam Tutor if you do not agree to take all of the terms and conditions stated on this page.
           </p>
           <h3 className="pt-4 text-lg font-semibold text-foreground">User Contributions</h3>
            <p>
@@ -34,7 +34,7 @@ export default function TermsPage() {
           </p>
           <h3 className="pt-4 text-lg font-semibold text-foreground">Disclaimer</h3>
            <p>
-            The materials on Blueprint's website are provided on an 'as is' basis. Eve Count Pte Ltd Singapore makes no warranties,
+            The materials on Exam Tutor's website are provided on an 'as is' basis. Eve Count Pte Ltd Singapore makes no warranties,
             expressed or implied, and hereby disclaims and negates all other warranties including, without
             limitation, implied warranties or conditions of merchantability, fitness for a particular purpose,
             or non-infringement of intellectual property or other violation of rights.

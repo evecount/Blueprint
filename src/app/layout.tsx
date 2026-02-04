@@ -8,20 +8,20 @@ import { FirebaseClientProvider } from '@/firebase/client-provider';
 const siteUrl = 'https://blueprintalk.com';
 
 export const metadata: Metadata = {
-  title: 'Blueprint: AI Study Tools & Storybook Creator',
-  description: 'Blueprint is a free learning platform with AI-powered quiz generation, homework help, and a magical storybook creator that turns your child\'s words into an illustrated colouring book.',
+  title: 'Exam Tutor: AI Study Tools & Storybook Creator',
+  description: 'Exam Tutor is a free learning platform with AI-powered quiz generation, homework help, and a magical storybook creator that turns your child\'s words into an illustrated colouring book.',
   keywords: ['AI study tools', 'quiz generator', 'homework help', 'storybook creator', 'coloring book maker', 'free educational resources', 'collaborative learning', 'AI for students', 'parenting tools'],
   openGraph: {
-    title: 'Blueprint: AI Study Tools & Storybook Creator',
+    title: 'Exam Tutor: AI Study Tools & Storybook Creator',
     description: 'A free, AI-powered learning platform with quiz generation and a magical storybook creator.',
     url: siteUrl,
-    siteName: 'Blueprint',
+    siteName: 'Exam Tutor',
     images: [
       {
         url: `${siteUrl}/images/hero-section.png`, // Assuming the hero image is the OG image
         width: 1200,
         height: 630,
-        alt: 'A student studying with AI-powered tools on Blueprint.'
+        alt: 'A student studying with AI-powered tools on Exam Tutor.'
       },
     ],
     locale: 'en_US',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Blueprint: AI Study Tools & Storybook Creator',
+    title: 'Exam Tutor: AI Study Tools & Storybook Creator',
     description: 'A free, AI-powered learning platform with quiz generation and a magical storybook creator.',
     images: [`${siteUrl}/images/hero-section.png`],
   },

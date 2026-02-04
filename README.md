@@ -1,6 +1,6 @@
-# Blueprint
+# Exam Tutor
 
-Welcome to Blueprint, your AI-powered collaborative learning partner! This application is designed to help students create and share interactive quizzes to master any subject.
+Welcome to Exam Tutor, your AI-powered collaborative learning partner! This application is designed to help students create and share interactive quizzes to master any subject.
 
 ## Features
 

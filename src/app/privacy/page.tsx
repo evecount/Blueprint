@@ -15,10 +15,10 @@ export default function PrivacyPage() {
         </CardHeader>
         <CardContent className="space-y-4 text-muted-foreground">
           <p>
-            This Privacy Policy is for the Blueprint application ("Blueprint", "the Service"), a property of Eve Count Pte Ltd Singapore. This policy explains how we handle information.
+            This Privacy Policy is for the Exam Tutor application ("Exam Tutor", "the Service"), a property of Eve Count Pte Ltd Singapore. This policy explains how we handle information.
           </p>
           <p>
-            Blueprint is designed to be used anonymously. We do not require you to create an account or provide
+            Exam Tutor is designed to be used anonymously. We do not require you to create an account or provide
             any personal identification information to use the core features of our service.
           </p>
           <h3 className="pt-4 text-lg font-semibold text-foreground">Image Uploads</h3>
